@@ -4,3 +4,4 @@ Noi dung thay doi tren feature
 Test feature branch
 Test feature branch
 Noi dung tinh nang login
+Noi dung tinh nang register
