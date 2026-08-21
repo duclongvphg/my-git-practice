@@ -7,3 +7,4 @@ Noi dung tinh nang login
 Noi dung tinh nang register
 Thong tin main
 Thong tin profile
+Noi dung de luyen revert
