@@ -6,3 +6,4 @@ Test feature branch
 Noi dung tinh nang login
 Noi dung tinh nang register
 Thong tin main
+Thong tin profile
